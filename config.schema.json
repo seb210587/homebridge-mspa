@@ -1,0 +1,45 @@
+{
+  "pluginAlias": "MSpa",
+  "pluginType": "platform",
+  "pluginName": "homebridge-mspa",
+  "headerDisplay": "Configuration de votre spa MSpa",
+  "schema": {
+    "type": "object",
+    "properties": {
+      "name": {
+        "title": "Nom de la plateforme",
+        "type": "string",
+        "default": "MSpa"
+      },
+      "email": {
+        "title": "Adresse e-mail MSpa Link",
+        "type": "string",
+        "required": true
+      },
+      "password": {
+        "title": "Mot de passe MSpa Link",
+        "type": "string",
+        "format": "password",
+        "required": true
+      },
+      "region": {
+        "title": "Région du serveur",
+        "type": "string",
+        "default": "ROW",
+        "enum": ["ROW", "US", "CH"]
+      },
+      "deviceId": {
+        "title": "Identifiant du spa (facultatif)",
+        "type": "string"
+      },
+      "pollInterval": {
+        "title": "Intervalle d'actualisation (secondes)",
+        "type": "integer",
+        "default": 60,
+        "minimum": 30,
+        "maximum": 300
+      }
+    },
+    "required": ["email", "password"]
+  }
+}
