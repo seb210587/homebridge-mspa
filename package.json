@@ -1,0 +1,17 @@
+{
+  "name": "homebridge-mspa",
+  "version": "0.1.0",
+  "description": "Homebridge integration for MSpa hot tubs",
+  "main": "index.js",
+  "keywords": [
+    "homebridge-plugin",
+    "mspa",
+    "spa"
+  ],
+  "engines": {
+    "node": ">=18.0.0",
+    "homebridge": ">=1.6.0"
+  },
+  "dependencies": {},
+  "license": "MIT"
+}
